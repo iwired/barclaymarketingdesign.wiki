@@ -1,18 +1,20 @@
 Welcome to the barclaymarketingdesign wiki!
 
 /** input consists of a number of products, followed by each Product's supply and demand parameters.
- *  followed by a number of surveyed prices, followed by competitor prices.
- * 
- *    2
- *    flashdrive H H
- *    ssd L H
- *    55
+ **  followed by a number of surveyed prices, followed by competitor prices.
+ ** 
+ **   2
+ **   flashdrive H H
+ **   ssd L H
+ **   55
 
- *   flashdrive X 1.0s
- *    ssd X 10.0
- *    flashdrive Y 0.9
- *    flashdrive Z 1.1
- *    ssd Y 12.5
+ **   flashdrive X 1.0s
+ **    ssd X 10.0
+ **   flashdrive Y 0.9
+ **    flashdrive Z 1.1
+ **    ssd Y 12.5
+ **/
+
 /**
  * Business Rules
  * If Supply is High and Demand is High,
