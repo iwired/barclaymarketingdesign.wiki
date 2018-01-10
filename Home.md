@@ -1,4 +1,5 @@
 Welcome to the barclaymarketingdesign wiki!
+
 // input consists of a number of products, followed by each Product's supply and demand parameters.
 // followed by a number of surveyed prices, followed by competitor prices.
 
